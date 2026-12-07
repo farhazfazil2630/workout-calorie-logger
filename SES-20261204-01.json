@@ -1,0 +1,26 @@
+{
+    "session_id": "SES-20261204-01",
+    "date": "2026-12-04",
+    "current_weight": 85.0,
+    "target_weight": 72.0,
+    "daily_calorie_goal": 2000.0,
+    "exercises": [
+        {
+            "name": "bench press",
+            "sets": 3,
+            "reps": 10,
+            "weight": 50.0,
+            "volume": 1500.0
+        }
+    ],
+    "meals": [
+        {
+            "name": "Chicken rice bowl",
+            "calories": 550.0
+        },
+        {
+            "name": "Chicken breast",
+            "calories": 200.0
+        }
+    ]
+}
